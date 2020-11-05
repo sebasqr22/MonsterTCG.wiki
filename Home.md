@@ -1,13 +1,13 @@
 Welcome to the MonsterTCG wiki!
-### Breve Descripción del problema:
+# Breve Descripción del problema:
 
 Para el proyecto #1 del curso Datos 1 nos asignaron la creación de un juego de cartas llamado Monster TECG. 
 
-## ¿De qué se trata el juego?
+### ¿De qué se trata el juego?
 
 El juego consiste en una pelea de cartas 1 vs 1 donde cada jugador tiene un deck(mazo) de cartas para hacer que la vida del oponente llegue a 0. 
 
-## Gameplay:
+### Gameplay:
 	
 El jugador empieza con 1000 de vida y 200 de maná. El maná es utilizado para poder utilizar las cartas y el máximo de maná es 1000. 
 El maná incrementa en un 25% cada turno.
@@ -19,33 +19,33 @@ Cada jugador empieza con 16 cartas en el mazo y 4 en la mano.Y en cada turno el 
 * Saltarse el turno, este no tiene restricciones.
 	
 
-Cartas: 
-	En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:}
-Esbirros:
-Tienen una puntuación de daño y costo de maná.
-Los tipos de esbirros son:
-Caballero: 
-Daño: 50
-Maná: 50
-Zombie:
-Daño: 100
-Maná: 80
-El Monstruo Morado
-Daño: 300
-Maná: 500
-Albino:
-Daño: 80
-Maná: 60
-Golem:
-Daño: 150
-Maná: 150
-El mago:
-Daño: 120
-Maná: 100
-El bicho CR7
-Daño: 240
-Maná: 300
-Kratos:
+### Cartas: 
+En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:
+* Esbirros:
+* * Tienen una puntuación de daño y costo de maná.
+* * Los tipos de esbirros son:
+* * * Caballero: 
+* * * *Daño: 50
+* * * *Maná: 50
+* * * Zombie:
+* * * *Daño: 100
+* * * *Maná: 80
+* * * El Monstruo Morado
+* * * *Daño: 300
+* * * *Maná: 500
+* * * Albino:
+* * * *Daño: 80
+* * * *Maná: 60
+* * * Golem:
+* * * *Daño: 150
+* * * *Maná: 150
+* * * El mago:
+* * * *Daño: 120
+* * * *Maná: 100
+* * * El bicho CR7
+* * * *Daño: 240
+* * * *Maná: 300
+* * * Kratos:
 Daño: 200
 Maná: 250
 El bromas:
