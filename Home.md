@@ -24,8 +24,8 @@ En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:
 * Esbirros:
 * * Tienen una puntuación de daño y costo de maná.
 * * Los tipos de esbirros son:
-* * * Caballero: 
-* * * *Daño: 50
+* * Caballero: 
+* * * Daño: 50
 * * * *Maná: 50
 * * * Zombie:
 * * * *Daño: 100
