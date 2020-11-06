@@ -37,15 +37,15 @@ En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:
        * Daño: 80
        * Maná: 60
      * Golem:
-     * Daño: 150
-* * * *Maná: 150
-* * * El mago:
-* * * *Daño: 120
-* * * *Maná: 100
-* * * El bicho CR7
-* * * *Daño: 240
-* * * *Maná: 300
-* * * Kratos:
+       * Daño: 150
+       * Maná: 150
+     * El mago:
+       * Daño: 120
+       * Maná: 100
+     * El bicho CR7
+       * Daño: 240
+       * Maná: 300
+     * Kratos:
 Daño: 200
 Maná: 250
 El bromas:
