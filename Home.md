@@ -46,92 +46,65 @@ En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:
        * Daño: 240
        * Maná: 300
      * Kratos:
-Daño: 200
-Maná: 250
-El bromas:
-Daño: 150
-Maná: 100
-Conejo Malo:
-Daño: 100
-Maná: 100
+       * Daño: 200
+       * Maná: 250
+     * El bromas:
+       * Daño: 150
+       * Maná: 100
+     * Conejo Malo:
+       * Daño: 100
+       * Maná: 100
+
+* Hechizos:
+  * Utilizan magia para causar un efecto en el enemigo o hacerle daño y tienen un costo de maná.
+  * Los tipos de hechizo son:
+    * Congelar: El siguiente jugador no puede atacar el siguiente turno.
+      * Maná: 150
+    * Curar: Se cura en una cantidad variable, la vida del jugador (100-300)
+      * Maná: 400
+      * Cura: 250
+    * Poder supremo: en el siguiente turno, el jugador puede invocar 3 cartas consecutivas sin importar el nivel de mana 
+      * Maná: 500
+    * Robar carta: roba una carta aleatoria del otro jugador. 
+      * Maná: 200
+    * El rayo: lanza un rayo al oponente quitándole vida.
+      * Daño: 100
+      * Maná: 50
+    * COVID-19: baja un poco la vida del oponente 
+      * Daño: 100
+      * Maná: 50
+    * Veneno: lanza un frasco de veneno que dañara al jugador
+      * Daño: 200
+      * Maná: 230
+    * Bola de fuego: lanza una bola de fuego al enemigo quitándole vida.
+      * Daño: 80 
+      * Maná: 50
+    * Escudo: El jugador que usa este hechizo no podrá tomar daño por 1 turno.
+      * Maná: 150
+    * Bulum Bulum: Aumenta el daño del siguiente esbirro en un 30%
+      * Maná: 200
+
+* Secretos:
+  * Al usar un secreto se pone una condición en la partida y cuando esa condición se cumpla, se activará el secreto.
+  * Los tipos de secretos son:
+    * La Juve: Si el Bicho CR7 te hace un gol de chilena, el oponente pierde 200 de vida
+      * Maná: 300
+    * Bloqueo de hechizos: si el oponente usa un hechizo contra el jugador que utilizó este secreto, será denegado.
+      * Maná: 200
+    * Arjona: Si el oponente utiliza el esbirro Conejo malo, Arjona lo cancela.
+      * Mana: 100 
+    * ………………..
 
 
+## ¿Cómo me conecto con el otro jugador?
 
-
-
-Hechizos:
-Utilizan magia para causar un efecto en el enemigo o hacerle daño y tienen un costo de maná.
-Los tipos de hechizo son:
-Congelar: El siguiente jugador no puede atacar el siguiente turno.
-Maná: 150
-Curar: Se cura en una cantidad variable, la vida del jugador (100-300)
-Maná: 400
-Cura: 250
-Poder supremo: en el siguiente turno, el jugador puede invocar 3 cartas consecutivas sin importar el nivel de mana 
-Maná: 500
-Robar carta: roba una carta aleatoria del otro jugador. 
-Maná: 200
-El rayo: lanza un rayo al oponente quitándole vida.
-Daño: 100
-Maná: 50
-COVID-19: baja un poco la vida del oponente 
-Daño: 100
-Maná: 50
-Veneno: lanza un frasco de veneno que dañara al jugador
-Daño: 200
-Maná: 230
-Bola de fuego: lanza una bola de fuego al enemigo quitándole vida.
-Daño: 80 
-Maná: 50
-Escudo: El jugador que usa este hechizo no podrá tomar daño por 1 turno.
-Maná: 150
-Bulum Bulum: Aumenta el daño del siguiente esbirro en un 30%
-Maná: 200
-
-
-Secretos:
-Al usar un secreto se pone una condición en la partida y cuando esa condición se cumpla, se activará el secreto.
-Los tipos de secretos son:
-La Juve: Si el Bicho CR7 te hace un gol de chilena, el oponente pierde 200 de vida
-Maná: 300
-Bloqueo de hechizos: si el oponente usa un hechizo contra el jugador que utilizó este secreto, será denegado.
-Maná: 200
-Arjona: Si el oponente utiliza el esbirro Conejo malo, Arjona lo cancela.
-Mana: 100 
-………………..
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-¿Cómo me conecto con el otro jugador?
 El juego funciona utilizando sockets para comunicarse entre jugadores. Cuando se inicia la aplicación el jugador ingrese su username y después tiene la opción de ser host de una partida o unirse a una partida.
 	Si se elige ser host,  se le asigna un puerto. Con este puerto y con el ip de host el jugador que elige unirse puede conectarse.
 
-Uso de JSON:
+## Uso de JSON:
 
-	JSON es utilizado para comunicarse entre los jugadores serializando y deserializando JSONs utilizando jackson.
-	JSON también se utiliza para inicializar las cartas. Cuando empieza la aplicación las cartas son leídas de un archivo JSON para después ser utilizadas en la creación del mazo y de la mano del jugador.
+JSON es utilizado para comunicarse entre los jugadores serializando y deserializando JSONs utilizando jackson.
+JSON también se utiliza para inicializar las cartas. Cuando empieza la aplicación las cartas son leídas de un archivo JSON para después ser utilizadas en la creación del mazo y de la mano del jugador.
 
 # Diagramas de Clases: 
 
