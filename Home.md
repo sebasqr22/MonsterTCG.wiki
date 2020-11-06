@@ -27,17 +27,17 @@ En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:
      * Caballero: 
        * Daño: 50
        * Maná: 50
-* * * Zombie:
-* * * *Daño: 100
-* * * *Maná: 80
-* * * El Monstruo Morado
-* * * *Daño: 300
-* * * *Maná: 500
-* * * Albino:
-* * * *Daño: 80
-* * * *Maná: 60
-* * * Golem:
-* * * *Daño: 150
+     * Zombie:
+       * Daño: 100
+       * Maná: 80
+     * El Monstruo Morado
+       * Daño: 300
+       * Maná: 500
+     * Albino:
+       * Daño: 80
+       * Maná: 60
+     * Golem:
+     * Daño: 150
 * * * *Maná: 150
 * * * El mago:
 * * * *Daño: 120
