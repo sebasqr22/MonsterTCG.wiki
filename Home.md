@@ -132,3 +132,6 @@ Uso de JSON:
 
 	JSON es utilizado para comunicarse entre los jugadores serializando y deserializando JSONs utilizando jackson.
 	JSON también se utiliza para inicializar las cartas. Cuando empieza la aplicación las cartas son leídas de un archivo JSON para después ser utilizadas en la creación del mazo y de la mano del jugador.
+
+
+
