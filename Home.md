@@ -134,4 +134,4 @@ Uso de JSON:
 	JSON también se utiliza para inicializar las cartas. Cuando empieza la aplicación las cartas son leídas de un archivo JSON para después ser utilizadas en la creación del mazo y de la mano del jugador.
 
 
-
+![Diagrama UML de la clase MenuInicial](https://github.com/sebasqr22/MonsterTCG/blob/main/img/MenuInicial.png)
