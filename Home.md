@@ -22,11 +22,11 @@ Cada jugador empieza con 16 cartas en el mazo y 4 en la mano.Y en cada turno el 
 ### Cartas: 
 En el juego hay un total de 30 cartas las cuales están divididas en 3 tipos:
 * Esbirros:
-* * Tienen una puntuación de daño y costo de maná.
-* * Los tipos de esbirros son:
-* * Caballero: 
-* * * Daño: 50
-* * * *Maná: 50
+   * Tienen una puntuación de daño y costo de maná.
+   * Los tipos de esbirros son:
+     * Caballero: 
+       * Daño: 50
+       * Maná: 50
 * * * Zombie:
 * * * *Daño: 100
 * * * *Maná: 80
