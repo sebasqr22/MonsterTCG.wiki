@@ -135,3 +135,4 @@ Uso de JSON:
 
 
 ![Diagrama UML de la clase MenuInicial](https://github.com/sebasqr22/MonsterTCG/blob/main/img/MenuInicial.png)
+![Diagrama UML de uso de Sockets](https://github.com/sebasqr22/MonsterTCG/blob/main/img/Envio%20Cartas.png)
